@@ -1,0 +1,12 @@
+Nandhini
+student name: Nandhini
+age: 24
+course: Data analyst
+score: 99%
+result: pass
+
+student name: Deepak
+age: 26
+course: SEO Analyst
+score: 95%
+result: pass
